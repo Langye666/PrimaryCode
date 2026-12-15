@@ -1,0 +1,2 @@
+# Reference environment: Python 3.8.20, PyTorch 2.4.1 (CPU)
+torch>=2.1
